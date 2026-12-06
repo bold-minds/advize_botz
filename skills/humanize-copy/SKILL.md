@@ -76,12 +76,12 @@ In the output folder:
    - Shorter is better; a fragment is fine.
    - Where a reassurance repeats on a screen, keep it once, where the reader has the worry.
    - Plain words a non-native reader knows; no idioms.
-   - Keep must-stay words verbatim; quoted words from the reader's own page stay as they are.
+   - Keep must-stay words verbatim; quoted words from the reader's own page stay as they are. The rest of a line that holds must-stay words is rewritten like any line.
    - Liked lines set the voice; rejected lines show what to avoid.
    - A flagged line is rewritten, not patched: a label becomes a sentence (a colon swapped for a full stop is still a label), a formal word gets the plain one ("trade membership" → "a trade association"), a disclaimer is cut or said in fewer words, never more.
    - A fix that would add a fact the caller didn't give goes to `## Questions`, not into Final.
    - A line nothing flagged stays as it is, Why `unchanged`.
 5. Write `humanized.md`, then run `python3 <this SKILL.md's folder>/scripts/check-humanized.py <output folder>`; fix lines until `FAILS: 0`.
 6. A fresh subagent (sonnet, high effort) given `## Product`, `## Facts`, the screens with each line's final words and the other must-stay lines, and none of the reasons or current words. First it reads every line cold as: a busy owner on a phone; an owner burned before who expects a catch; a non-native English reader; an ad reviewer; owners in very different trades (therapist, restaurant, mechanic, online shop); someone who isn't the owner (an employee, a competitor). It hunts idioms ("stays put", "came up empty", "folks"), double meanings ("get into your site" reads as hacking), scam-sounding words, words implying the site was already copied or changed, anything too casual for a law firm or a therapist, claims about the reader's customers the page doesn't support, and contradictions between lines. Only then is it given each line's current words, and with `## Facts` it hunts promises dropped or changed and information lost (a wait time, a follow-up disclosure). It writes `cold-read.md`: `| Key | Reading | Who | Fix |` for risky lines only, then the clean keys as a list.
-7. Put each fix into Final and its Why. A risk in a must-stay line or an approved line, or a fix that adds a fact, goes to `## Questions` with a pick; never change one. Rerun the check until `FAILS: 0`; when a cold-read fix fails the check, find words that pass both rather than dropping either.
+7. Put each fix into Final and its Why, held to step 4's rules: a fix that adds a label, an order or a stock phrase ("Start here.") is reworded. A risk in a must-stay line or an approved line, or a fix that adds a fact, goes to `## Questions` with a pick; never change one. Rerun the check until `FAILS: 0`; when a cold-read fix fails the check, find words that pass both rather than dropping either.
 8. Return what `## Out` says.
