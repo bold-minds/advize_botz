@@ -12,7 +12,7 @@ Thanks for your interest in contributing. Here's how to get involved.
 ## Repository structure
 
 ```
-advice/
+advize_botz/
   .claude-plugin/
     plugin.json             # Plugin metadata
     marketplace.json        # Lets the repo be added as its own marketplace
@@ -38,9 +38,11 @@ advice/
       references/           # Reflection file format
     hold-commitments/       # Commitment accountability
     demand-numbers/         # "What's the number?" — reads the user's metrics reference
+    humanize-copy/          # Customer-facing words made to read like a person wrote them
+      scripts/              # Habit finder and output check
 ```
 
-Two skills from [bold-minds/bots](https://github.com/bold-minds/bots)' `foundations` plugin, `capture-intent` and `check-evidence`, pair well with this one but are not required.
+Two skills from [skillz](https://github.com/bold-minds/skillz_botz), `capture-intent` and `check-evidence`, pair well with this one but are not required.
 
 Bookshelves are not in this repo. A focus reads its canon from `{kb_path}/bookshelf/<focus>/`, which the user owns.
 

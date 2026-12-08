@@ -27,7 +27,38 @@ Nothing here assumes a particular life, business, or set of sources.
 | `/business` | Portfolio-level operating conversation, unit economics, pricing, channels, decisions. |
 | `/career` | The job search as a pipeline: sourcing against a locked filter set, screens, application prep, interview prep, the offer prepared for the other rooms. |
 
-Release scope, architecture, the ship date, and the implementation itself are `/software`, which lives in the coding plugin. This plugin advises; that one builds.
+Building software is the appz plugin ([appz_botz](https://github.com/bold-minds/appz_botz)). This plugin advises; that one builds.
+
+Plugin commands are namespaced, so `/life` is `/advize:life` in full. The short form works as long as no other command is named `life`.
+
+### Example: a first `/life` session
+
+Config, in the project you work from:
+
+```markdown
+<!-- .claude/life.local.md -->
+---
+kb_path: /absolute/path/to/your/knowledge-base
+persona: Ada
+---
+```
+
+Then:
+
+```
+> /advize:life
+```
+
+With an empty knowledge base, the reply opens onboarding. Illustrative, not a transcript:
+
+```
+Welcome. This is a personal growth companion — it helps you set goals, track
+commitments, and stay honest about the gap between what you say matters and
+what you actually do. Before we start: this is not therapy, medical advice,
+or crisis support. ... Ready to continue?
+```
+
+After setup, the same command opens with a greeting that remembers the last conversation; the day's commitments come up at a natural pause, not as the hello.
 
 ## The skills
 
