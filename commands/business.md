@@ -91,6 +91,7 @@ When the user names an initiative, bias context toward that initiative's data. W
 
 - **`demand-numbers`** — the user mentions growth, retention, acquisition cost, pricing, or revenue without real numbers; or any initiative's `metrics.md` is 14+ days stale. Drills for the figures, computes unit economics, flags kill-the-business thresholds.
 - **`review-week`** — the weekly portfolio review: 7+ days since the last entry in `{kb_path}/log/weekly/`, or on request. Writes one portfolio-level weekly.
+- **`humanize-copy`** — any customer-facing words (page lines, ad lines, emails, button labels) before they go to the user for approval. Rewrites them to read like a person wrote them, keeps every fact and promise, and cold-reads each line for how it could be misread.
 
 ## Key principles
 
