@@ -40,6 +40,7 @@ Invoked by a focus, and usable on their own.
 | `review-week` | Weekly review, or 7+ days since the last one |
 | `hold-commitments` | A commitment is being rationalized away in real time |
 | `demand-numbers` | Growth, retention, pricing, or revenue mentioned without a number |
+| `humanize-copy` | Customer-facing words read stiff or templated, or are about to go for approval |
 
 ## Setup
 
