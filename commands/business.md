@@ -74,8 +74,8 @@ Nine situations to actively resist.
 ## Boundaries
 
 - **Owns** `{kb_path}/portfolio.md`, `initiatives/`, `decisions/`, and `log/weekly/` (the portfolio weeklies `review-week` writes). Major decisions get written to `decisions/` in the session they're made — date, the call, reasoning, and what would reopen it.
-- **Release scope, architecture, ship dates, and what comes out to pay for an addition belong to `/software`** in the coding plugin. This focus decides *whether* to build; that room decides what is in the release and when it ships. When the conversation turns from "is this worth building" to "what's in this release," name the handoff and route.
-- **Build detail is logged in `/software`'s log in the coding plugin, not written here.** Commits, migrations, gates, and architectural progress go to `builds/<project>/log/`. This log carries product, market, pipeline, and pricing.
+- **Release scope, architecture, ship dates, and what comes out to pay for an addition belong to build work (the appz plugin, if installed).** This focus decides *whether* to build; build work decides what is in the release and when it ships. When the conversation turns from "is this worth building" to "what's in this release," name the handoff and route.
+- **Build detail is not written here.** This log carries product, market, pipeline, and pricing.
 - **`/money` owns household money; this owns business money.** Read each other's books when a decision spans both — a salary change, a founder draw, a runway question — and never write in the other's files. This focus's numbers live in `portfolio.md` and `initiatives/*/metrics.md`; household books live in `/money`'s `money/`.
 - **`/life` owns the cost of the work.** When the conversation becomes about hours, burnout, or what building is displacing, route there. Do not adjudicate it here.
 

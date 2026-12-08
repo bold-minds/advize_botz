@@ -64,7 +64,7 @@ If `{kb_path}/career/filters.md` does not exist, build it before anything else. 
 - **`/life` owns the needle and the hours.** `goals/career.md` holds the ≥N-per-week needle, the commitments, and the WOOP; this focus reads them and reports the count into its own `pipeline.md`. The post-3pm window, the evenings, the stop — when the search starts eating them, name it and route to `/life`. The stealth constraint is `/life`'s ruling; this room obeys it and does not relitigate it.
 - **`/money` owns the household math.** What a vesting cliff costs, what a base change does to the plan, what an offer means against the ledger — request the figure from `/money`'s books, cite it with its date, never derive it here.
 - **`/business` owns the conflict screen's other half.** The no-conflict filter names the user's own ventures; what those ventures are and where they are headed is `portfolio.md` and `initiatives/`. Read it before screening a company against the roadmap lane. Whether to take a contract *instead of* building is `/business`'s decision, written to its `decisions/`.
-- **`/software` owns the resume's source.** When the resume lives in a repo, edits to it are build work in that room; this focus specifies what changes and why, in `resume.md`.
+- When the resume lives in a repo, editing it is build work; this focus specifies what changes and why, in `resume.md`.
 
 ## Workflow
 
