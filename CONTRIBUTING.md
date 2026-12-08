@@ -1,4 +1,4 @@
-# Contributing to Advice
+# Contributing to Advize
 
 Thanks for your interest in contributing. Here's how to get involved.
 
@@ -6,7 +6,7 @@ Thanks for your interest in contributing. Here's how to get involved.
 
 1. Fork and clone the repo
 2. Install [Claude Code](https://claude.ai/code)
-3. Install the plugin locally: `claude plugin marketplace add /path/to/your/clone`, then `claude plugin install advice@advice`
+3. Install the plugin locally: `claude plugin marketplace add /path/to/your/clone`, then `claude plugin install advize@advize`
 4. Run `/life` to test the onboarding flow
 
 ## Repository structure

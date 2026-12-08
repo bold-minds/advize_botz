@@ -1,4 +1,4 @@
-# advice
+# advize
 
 Long-running advisor sessions for Claude Code, one per **focus** — an area of your life you actually want help with. Each focus has its own persona, its own reading list, and its own knowledge base, and none of your data lives in this repo.
 
@@ -46,8 +46,8 @@ Invoked by a focus, and usable on their own.
 Install the plugin:
 
 ```
-claude plugin marketplace add bold-minds/advice
-claude plugin install advice@advice
+claude plugin marketplace add bold-minds/advize
+claude plugin install advize@advize
 ```
 
 Then create a config file per focus you want, in the project you'll use it from:
