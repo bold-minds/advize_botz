@@ -46,7 +46,7 @@ Invoked by a focus, and usable on their own.
 Install the plugin:
 
 ```
-claude plugin marketplace add bold-minds/advize
+claude plugin marketplace add bold-minds/advize_botz
 claude plugin install advize@advize
 ```
 
