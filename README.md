@@ -43,7 +43,14 @@ Invoked by a focus, and usable on their own.
 
 ## Setup
 
-Install the plugin, then create a config file per focus you want, in the project you'll use it from:
+Install the plugin:
+
+```
+claude plugin marketplace add bold-minds/advice
+claude plugin install advice@advice
+```
+
+Then create a config file per focus you want, in the project you'll use it from:
 
 ```markdown
 <!-- .claude/life.local.md -->
